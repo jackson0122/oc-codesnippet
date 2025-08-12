@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>IDECodeSnippetCompletionPrefix</key>
+	<string>se</string>
+	<key>IDECodeSnippetCompletionScopes</key>
+	<array>
+		<string>All</string>
+	</array>
+	<key>IDECodeSnippetContents</key>
+	<string>/** 视频清晰度类型 1:流畅 2:标清 3:高清 */
+typedef NS_ENUM(NSInteger,KLVideoType){
+    /** 流畅 */
+    KLVideoTypeFD = 1,
+    /** 标清 */
+    KLVideoTypeSD = 2,
+    /** 高清 */
+    KLVideoTypeHD = 3
+};</string>
+	<key>IDECodeSnippetIdentifier</key>
+	<string>37991FF4-453A-4E14-A228-E3847A621CA1</string>
+	<key>IDECodeSnippetLanguage</key>
+	<string>Xcode.SourceCodeLanguage.Objective-C</string>
+	<key>IDECodeSnippetPlatformFamily</key>
+	<string>iphoneos</string>
+	<key>IDECodeSnippetSummary</key>
+	<string>枚举</string>
+	<key>IDECodeSnippetTitle</key>
+	<string>枚举</string>
+	<key>IDECodeSnippetUserSnippet</key>
+	<true/>
+	<key>IDECodeSnippetVersion</key>
+	<integer>2</integer>
+</dict>
+</plist>
